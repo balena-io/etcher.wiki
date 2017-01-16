@@ -3,8 +3,9 @@ This document aims to serve as an ever-evolving list of pointers and advice on h
 General guidelines:
 
 - Always ask the operating system, version, and architecture
-- Always ask what Etcher version they are running
+- Always ask what Etcher version they are running, and ask them to try to reproduce with the latest one if that's not what they are running
 - Try to reproduce the issue yourself
+- Check the list of issues to ensure the reported issue was not recently fixed on master, or its not a duplicate one. If an issue already exists for it, then ensure the user runs any debugging steps we outlined on the existing issue.
 
 Check the [USER DOCUMENTATION](https://github.com/resin-io/etcher/blob/master/docs/USER-DOCUMENTATION.md) document before.
 
