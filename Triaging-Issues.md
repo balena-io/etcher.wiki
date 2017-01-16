@@ -94,3 +94,10 @@ Ask the user to enable unsafe mode. For safety purposes we will not attempt to i
 ## Users unable to run the app after installing from source
 
 - Check if the user is simply doing an `npm install`. That will not work, since we need to configure NPM to build to the right electron headers, etc. Ask the user to use our build scripts to install dependencies.
+
+
+## EIO errors during flashing/validating
+
+- This usually happens due to malfunctioning SDCards/SDCard adapters. Ask the user to try with another ones. We included a fix in v1.0.0-beta.18 where every I/O operating will be retried up to 10 times on EIO, so this issue should be rarer now.
+
+- Ensure we know if the error happens during flashing or validating, so we know its a read EIO or a write EIO.
