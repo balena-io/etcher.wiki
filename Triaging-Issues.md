@@ -101,3 +101,7 @@ Ask the user to enable unsafe mode. For safety purposes we will not attempt to i
 - This usually happens due to malfunctioning SDCards/SDCard adapters. Ask the user to try with another ones. We included a fix in v1.0.0-beta.18 where every I/O operating will be retried up to 10 times on EIO, so this issue should be rarer now.
 
 - Ensure we know if the error happens during flashing or validating, so we know its a read EIO or a write EIO.
+
+## AppImage doesn't run
+
+- AppImages require FUSE to work. Ensure the user has that dependency installed.
