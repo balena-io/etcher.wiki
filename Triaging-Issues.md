@@ -1,5 +1,3 @@
-# Triaging Issues
-
 This document aims to serve as an ever-evolving list of pointers and advice on how to debug user's issues.
 
 General guidelines:
