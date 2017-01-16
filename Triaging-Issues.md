@@ -8,6 +8,8 @@ General guidelines:
 - Always ask what Etcher version they are running
 - Try to reproduce the issue yourself
 
+Check the [USER DOCUMENTATION](https://github.com/resin-io/etcher/blob/master/docs/USER-DOCUMENTATION.md) document before.
+
 ## Drive doesn't boot
 
 **If the issue can't be identified, ask the user to upload the image file somewhere for further investigation, and save it on resin.io's Google Drive, so we ensure we don't lose access to it.**
@@ -87,4 +89,3 @@ Ask the user to enable unsafe mode. For safety purposes we will not attempt to i
 ## Application doesn't start on GNU/Linux
 
 - Check if the user is running from an AppImage. The AppImage has no way of declaring dependencies, and it requires certain things to be available from the host OS. Check the list here: https://github.com/resin-io/etcher/blob/master/docs/USER-DOCUMENTATION.md#runtime-gnulinux-dependencies. Ask the user to install any missing one. The tricky part about this is that if try to open the AppImage by doubly clicking on it, or by opening it from a desktop environment application menu, you won't see the output error, so ask the user to run the AppImage from the command line.
-
