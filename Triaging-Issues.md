@@ -36,6 +36,8 @@ This usually indicates a coding bug in our Windows drive detection script. Take 
 
 **If the issue can't be identified, or it can be consistently reproduced with a certain image, ask the user to upload the file somewhere for further investigation, and save it on resin.io's Google Drive, so we ensure we don't lose access to it.**
 
+- Discard any decompression related issue by asking the user if his image is compressed, and ask him to flash to it after manually decompressing it.
+
 - The [etcher-image-write](https://github.com/resin-io-modules/etcher-image-write) modules exposes a nice CLI (see `bin/cli.js`) when installing globally (e.g: `npm install -g etcher-image-write`). Ask the user to try to reproduce that way, so we narrow the issue further.
 
 - Make sure the user provides a screenshot of the uncaught error along with the *full* stack trace
@@ -89,3 +91,7 @@ Ask the user to enable unsafe mode. For safety purposes we will not attempt to i
 ## Application doesn't start on GNU/Linux
 
 - Check if the user is running from an AppImage. The AppImage has no way of declaring dependencies, and it requires certain things to be available from the host OS. Check the list here: https://github.com/resin-io/etcher/blob/master/docs/USER-DOCUMENTATION.md#runtime-gnulinux-dependencies. Ask the user to install any missing one. The tricky part about this is that if try to open the AppImage by doubly clicking on it, or by opening it from a desktop environment application menu, you won't see the output error, so ask the user to run the AppImage from the command line.
+
+## Users unable to run the app after installing from source
+
+- Check if the user is simply doing an `npm install`. That will not work, since we need to configure NPM to build to the right electron headers, etc. Ask the user to use our build scripts to install dependencies.
